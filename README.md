@@ -19,7 +19,7 @@ I enjoy transforming raw data into meaningful insights and developing intelligen
 - 🔬 Research experience in AI-based audio classification
 - 🌱 Currently improving my analytical and AI engineering skills
 - 💡 Interested in AI applications in agriculture, sustainability, and robotics
-- 📫 Reach me at: **YOUR_EMAIL**
+- 📫 Reach me at: vietha1882005@gmail.com
 
 ---
 
