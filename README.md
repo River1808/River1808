@@ -1,4 +1,4 @@
-# 👋 Hi, I'm River
+# 👋 Hi, I'm Viet Ha (River)
 
 ### Data Analytics | Applied AI | Machine Learning
 
