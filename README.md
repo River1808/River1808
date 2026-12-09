@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Viet Ha (River)
+#  Hi, I'm Viet Ha (River)
 
 ### Data Analytics | Applied AI | Machine Learning
 
@@ -8,7 +8,7 @@
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
 I'm a senior Computer Science and Engineering student at Vietnamese-German University (VGU), passionate about data analytics, applied artificial intelligence, and machine learning.
 
@@ -35,7 +35,7 @@ I enjoy transforming raw data into meaningful insights and developing intelligen
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
-### 🤖 Applied AI & Machine Learning
+### Applied AI & Machine Learning
 
 <p>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
@@ -44,7 +44,7 @@ I enjoy transforming raw data into meaningful insights and developing intelligen
   <img src="https://img.shields.io/badge/Deep_Learning-8A2BE2?style=for-the-badge"/>
 </p>
 
-### 💻 Programming & Tools
+### Programming & Tools
 
 <p>
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
@@ -55,9 +55,9 @@ I enjoy transforming raw data into meaningful insights and developing intelligen
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
-### 🫁 Real-Time Cough Detection
+###  Real-Time Cough Detection
 Multi-label audio classification system using deep learning to identify cough-related audio patterns.
 
 - ResNet50 + BiLSTM architecture
@@ -65,7 +65,7 @@ Multi-label audio classification system using deep learning to identify cough-re
 - PANNs pretrained model exploration
 - PyTorch
 
-### 🌾 Kaggriculture Reinforcement Learning
+###  Kaggriculture Reinforcement Learning
 Developing intelligent agents for an agricultural simulation environment.
 
 - Deep Q-Network (DQN)
@@ -73,7 +73,7 @@ Developing intelligent agents for an agricultural simulation environment.
 - State representation and reward optimization
 - Python & PyTorch
 
-### 🤖 3D Vision-Guided Robotic Harvesting
+### 3D Vision-Guided Robotic Harvesting
 Exploring AI-powered robotic harvesting with a UR10e robotic arm.
 
 - ROS 2
@@ -81,7 +81,7 @@ Exploring AI-powered robotic harvesting with a UR10e robotic arm.
 - AI-driven agriculture
 - Simulation and integration
 
-### 🛗 Churn Prediction
+### Churn Prediction
 Developed a prediction model for Churn Prediction in Gym.
 
 - Data Visualisation with Python
@@ -90,7 +90,7 @@ Developed a prediction model for Churn Prediction in Gym.
 
 ---
 
-## 📈 GitHub Analytics
+## GitHub Analytics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=River1808&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
@@ -103,7 +103,7 @@ Developed a prediction model for Churn Prediction in Gym.
 
 ---
 
-## 🤝 Connect With Me
+## Connect With Me
 
 <p>
   <a href="https://github.com/River1808">
