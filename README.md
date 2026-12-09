@@ -3,7 +3,7 @@
 <h3 align="center">Computer Science & Engineering | AI/ML | Robotics</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Machine+Learning+Enthusiast;AI+%26+Robotics+Developer;Passionate+about+Intelligent+Systems" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Machine+Learning+Enthusiast;AI+%26+Business+Analyst;Passionate+about+Intelligent+Systems" />
 </p>
 
 ---
@@ -40,11 +40,14 @@
 - 🤖 **Robotic Harvesting** — ROS 2 and UR10e robotic arm integration.
 - 🛗 **Digital Elevator Controller** — FSM-based controller using Verilog HDL.
 
+
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=River1808&show_icons=true&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=River1808&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=River1808&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=River1808&layout=compact&theme=tokyonight)
 
 ---
 
