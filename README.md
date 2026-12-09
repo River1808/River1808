@@ -10,7 +10,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science and Engineering student at Vietnamese-German University (VGU), passionate about data analytics, applied artificial intelligence, and machine learning.
+I'm a senior Computer Science and Engineering student at Vietnamese-German University (VGU), passionate about data analytics, applied artificial intelligence, and machine learning.
 
 I enjoy transforming raw data into meaningful insights and developing intelligent systems to solve real-world problems.
 
@@ -109,7 +109,7 @@ Designing a finite-state-machine-based digital elevator controller.
   <a href="https://github.com/River1808">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/hanguyennhatviet/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
