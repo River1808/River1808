@@ -81,12 +81,12 @@ Exploring AI-powered robotic harvesting with a UR10e robotic arm.
 - AI-driven agriculture
 - Simulation and integration
 
-### 🛗 Digital Elevator Controller
-Designing a finite-state-machine-based digital elevator controller.
+### 🛗 Churn Prediction
+Developed a prediction model for Churn Prediction in Gym.
 
-- Verilog HDL
-- FSM design
-- Digital logic and verification
+- Data Visualisation with Python
+- Linear Regression, Decision Tree, GridSearchCV
+- Report Writing and Data Analysing
 
 ---
 
